@@ -1,3 +1,15 @@
+- title: Skills
+  type: map
+  contents:
+    - name: Languages
+      value: Python, C++, Java, SQL, TypeScript
+    - name: Physics-AI & Machine Learning
+      value: PyTorch, physics-informed neural networks, operator learning, model order reduction, encoder-decoder architectures, generative language models, RAG
+    - name: Computational Science
+      value: Partial & ordinary differential equations, numerical analysis, optimization, computational fluid dynamics, graphical models
+    - name: High-Performance Computing
+      value: Distributed GPU programming, large dataset processing, PyTorch, JAX, Git
+
 - title: Education
   type: time_table
   contents:
@@ -5,50 +17,59 @@
       institution: North Carolina State University, Raleigh, NC, USA
       year: 2024-Present
       description:
-        - Goodnight Doctoral Fellow PhD in Applied Mathematics
-        - Currently studying deep learning approximations to solution operators, deep learning reduced order models, and physics informed neural networks
+        - "Goodnight Doctoral Fellow, advised by Dr. Yeonjong Shin"
+        - Researching model order reduction, operator learning and neural operators for PDE-governed systems, and data-driven generalizations of classical algorithms.
     - title: MS, Applied Mathematics
       institution: North Carolina State University, Raleigh, NC, USA
       year: 2024-2026
       description:
-        - Qualifying examinations in numerical analysis, biomathematical modeling, and partial differential equations
-        - Predominant focus on computational functional analysis, machine learning, numerical PDEs, and computational inverse problems
-        - Teaching and instructional experience across a variety of undergraduate mathematics courses
-        - Assistant Director, NCSU Undergrad Directed Reading Program
-        - Referee, Triangle Computational Math Modeling Contest
+        - "Goodnight Fellow. GPA 3.76/4.0, Summa Cum Laude."
+        - Qualifying examinations in biomathematical modeling, numerical analysis, and partial differential equations.
+        - Applied physics-informed deep neural networks to computational fluid dynamics problems in operator space, learning solution operators in place of per-instance PDE solves.
+        - Used encoder-decoder frameworks to identify and correct ionospheric interference in synthetic-aperture radar (SAR) imaging inversion problems.
     - title: BS, Mathematics & Computer Science
       institution: Tulane University of Louisiana, New Orleans, LA, USA
       year: 2020-2024
       description:
-        - Bachelors of Science in Mathematics and Computer Science with a minor in Philosophy (GPA 3.91).
-        - Focus on statistics, data science, machine learning, and computer programming.
-        - Extensive research experience across multiple independent and university-backed projects.
+        - "Minor in Philosophy. GPA 3.93/4.0. Advised by Dr. Daniel Bernstein."
+        - Developed a retrieval-augmented generation (RAG) tool to answer natural-language queries over local city council meeting transcripts.
+        - Analyzed the effects of climate events on police and service call rates across groups, locations, and time in New Orleans.
+        - Built a training pipeline, visualizer, and query application for embedding-space control vectors in the Mistral-7B language model.
 
 - title: Experience
   type: time_table
   contents:
+    - title: Mathematics Instructor
+      institution: North Carolina State University, Raleigh, North Carolina
+      year: 2024-Present
+      description:
+        - Taught MA 131 and MA 141, introductory calculus courses at NC State.
+        - Developed and administered in-person and virtual courses, as well as one-on-one instruction and tutoring resources.
+
     - title: Database Developer
       institution: Vanderbilt University Medical Center, Nashville, Tennessee
       year: 2024-2024
       description:
-        - Developed Java-based application and controller software for patient data within VUMC relational data lakes to improve and streamline query and exporting methods.
-        - Produced deployable enterprise-grade services, profiles, and utilities to align unorganized study data with institutional workflows and access procedures.
+        - Built a Java data-access framework with JPA and Hibernate for interacting with VUMC patient databases.
+        - Constructed an Angular front-end application for filtering, querying, and extracting data in a no-code, accessible manner.
+        - Collaborated with VUMC developers, engineers, and researchers in an Agile framework to improve research, patient confidentiality, and security workflows.
 
     - title: Machine Learning Intern
       institution: National Center for Atmospheric Research, Boulder, Colorado
       year: 2023 - 2023
       description:
-        - Streamlined distributed neural network used to decompress cloud particle algorithms in PyTorch to improve performance and decrease computational load as part of the NCAR Computational and Information Systems Lab.
-        - Conducted data management and processing, as well as model training and evaluation in parallel on the NSF Derecho computer.
-        - Collaborated with NOAA and NCAR developers, atmospheric scientists, and hardware engineers to ensure a practical, effective, and meaningful model framework.
-        - Presented findings at NCAR SIPARCS Seminar in August 2023.
+        - Scaled and optimized a distributed multi-GPU PyTorch neural network for cloud particle decompression, cutting training cost and computational load, as part of the NCAR Computational and Information Systems Lab.
+        - Managed large-scale atmospheric datasets and ran parallel model training and evaluation across multi-node GPU allocations on the NSF NCAR Cheyenne and Derecho supercomputers.
+        - Collaborated with NOAA and NCAR developers, atmospheric scientists, and hardware engineers to deliver a practical, effective model framework.
+        - Presented findings at the NCAR SIParCS Seminar in August 2023.
 
-    - title: Numerical Statistics Researcher
+    - title: Undergraduate Research Assistant
       institution: Tulane University Mathematics Department, New Orleans, Louisiana
       year: 2021 - 2023
       description:
-        - Researched fitting graphical models from data, specifically the graphical Lasso convex optimization method, and the likelihood of sufficient data points required to fit it.
-        - Spanned numerical estimation, convex optimization, graphical models, statistical inference, and algebraic geometry.
+        - Developed a novel algorithm for the graphical lasso covariance estimator that replaces convex optimization with an exact algebraic-geometric characterization, published as a preprint.
+        - Numerically modeled a novel probability function, characterizing previously unknown behavior with high confidence and interpretability.
+        - Presented findings at the SIAM Conference on Applied Algebraic Geometry (AG23) at Eindhoven University of Technology, Netherlands, in July 2023.
 
     - title: Station Engineer
       institution: WTUL 91.5 New Orleans, New Orleans, Louisiana
@@ -60,8 +81,31 @@
       institution: Georgia Institute of Technology, Atlanta, Georgia
       year: 2021 - 2021
       description:
-        - Participated in biomathematical modeling accelerator internship utilizing NetLogo and other agent-based simulation tools to design biological and ecological models in conjunction with teams from Northwestern, Brown, Clemson, Tulane, Georgia Tech, and University of Florida.
-        - Simulated gas-particle biochemical signaling diffusion from acacia trees and their impact on giraffe predation patterns.
+        - Built an interactive, real-time agent-based model of a savanna ecosystem in NetLogo, covering agent behavior, atmospheric conditions, and reproduction rates, through the Southeast Center for Mathematics and Biology.
+        - Simulated gas-particle biochemical signaling diffusion from acacia trees and their impact on giraffe predation patterns, in conjunction with teams from Northwestern, Brown, Clemson, Tulane, Georgia Tech, and University of Florida.
+
+- title: Service
+  type: time_table
+  contents:
+    - title: Graduate Student Mentor
+      institution: NCSU Mathematics Directed Reading Program
+      year: 2024-Present
+      description:
+        - "Fall 2026: Intro to Analog Computing, advising Marcus O'Hara."
+        - "Spring 2025: Classical Machine Learning Algorithms, advising Aryan Parikh."
+
+    - title: Referee
+      institution: Intercollegiate Math Modeling Challenge
+      year: 2025-Present
+      description:
+        - Refereed student-developed models, data processing, and results presentation.
+
+    - title: Supplemental Instructor
+      institution: Tulane University, New Orleans, Louisiana
+      year: 2021 - 2024
+      description:
+        - Assisted in teaching undergraduate single-variable and multivariable calculus through the Supplemental Instruction program.
+        - Created review materials, lectures, and resources to help students with assignments and exams, in coordination with faculty and graduate assistants.
 
 - title: Honors and Awards
   type: time_table
