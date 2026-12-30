@@ -4,5 +4,5 @@ permalink: /cv/
 title: cv
 nav: true
 nav_order: 4
-cv_pdf: PhDResumeOutlaw_Fall26.pdf
+cv_pdf: PhDResumeOutlaw_Spring27.pdf
 ---
