@@ -87,7 +87,7 @@
 - title: Service
   type: time_table
   contents:
-    - title: Graduate Student Mentor
+    - title: Assistant Director and Graduate Student Mentor
       institution: NCSU Mathematics Directed Reading Program
       year: 2024-Present
       description:
@@ -95,7 +95,7 @@
         - "Spring 2025: Classical Machine Learning Algorithms, advising Aryan Parikh."
 
     - title: Referee
-      institution: Intercollegiate Math Modeling Challenge
+      institution: '<a href="https://sites.duke.edu/im2c/">Intercollegiate Math Modeling Challenge</a>'
       year: 2025-Present
       description:
         - Refereed student-developed models, data processing, and results presentation.
